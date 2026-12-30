@@ -1,0 +1,3 @@
+Source: Ganjoor contributors, https://github.com/ganjoor/ganjoor-data
+Reader extracts and grouping by Shabane. Adapted data is provided under CC BY-NC-SA 4.0.
+See LICENSE and literary-sources.json for licensing and annotation credits.
